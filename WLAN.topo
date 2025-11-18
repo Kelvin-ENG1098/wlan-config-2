@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UNICODE" ?>
+<topo version="1.3.00.100">
+    <devices>
+        <dev id="330EFB5C-D1BC-43e9-8996-5E2077A090D1" name="STAFF STA1" poe="0" model="STA" settings=" -simsta_ip 0.0.0.0  -simsta_mask 0.0.0.0  -simsta_gateway 0.0.0.0  -simsta_mac 54-89-98-9B-07-AE  -simsta_check 0 " system_mac="54-89-98-9B-07-AE" com_port="0" bootmode="0" cx="259.000000" cy="260.000000" edit_left="286" edit_top="314">
+            <slot number="slot17" isMainBoard="1" />
+        </dev>
+        <dev id="924B2580-44CC-4f03-8FF5-411F757497AE" name="AP1" poe="0" model="AP4050" settings=" -apMac 00-E0-FC-7F-7E-F0 -apSN 210235448310096F294E" system_mac="00-E0-FC-7F-7E-F0" com_port="2005" bootmode="0" cx="423.000000" cy="326.000000" edit_left="450" edit_top="380">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="67906DF3-190A-4f12-BE42-15CB460E9FB9" name="STA2" poe="0" model="STA" settings=" -simsta_ip 0.0.0.0  -simsta_mask 0.0.0.0  -simsta_gateway 0.0.0.0  -simsta_mac 54-89-98-53-20-47  -simsta_check 0 " system_mac="54-89-98-53-20-47" com_port="0" bootmode="0" cx="345.000000" cy="408.000000" edit_left="372" edit_top="462">
+            <slot number="slot17" isMainBoard="1" />
+        </dev>
+        <dev id="A0A59A98-1089-4289-A294-5E554FAEB2D1" name="Staff Cellphone2" poe="0" model="Cellphone" settings=" -simsta_ip 0.0.0.0  -simsta_mask 0.0.0.0  -simsta_gateway 0.0.0.0  -simsta_mac 54-89-98-5A-5B-C4  -simsta_check 0 " system_mac="54-89-98-5A-5B-C4" com_port="0" bootmode="0" cx="748.000000" cy="380.000000" edit_left="775" edit_top="434">
+            <slot number="slot17" isMainBoard="1" />
+        </dev>
+        <dev id="948433A3-9017-44e5-BB6C-D1808A469C70" name="Cellphone1" poe="0" model="Cellphone" settings=" -simsta_ip 0.0.0.0  -simsta_mask 0.0.0.0  -simsta_gateway 0.0.0.0  -simsta_mac 54-89-98-B7-3E-11  -simsta_check 0 " system_mac="54-89-98-B7-3E-11" com_port="0" bootmode="0" cx="691.000000" cy="322.000000" edit_left="718" edit_top="376">
+            <slot number="slot17" isMainBoard="1" />
+        </dev>
+        <dev id="C29D3CD8-A180-49a2-B3DE-37FC2043CA82" name="AP2" poe="0" model="AP4050" settings=" -apMac 00-E0-FC-A8-0A-D0 -apSN 2102354483100F808301" system_mac="00-E0-FC-A8-0A-D0" com_port="2006" bootmode="0" cx="792.000000" cy="319.000000" edit_left="819" edit_top="373">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+            </slot>
+        </dev>
+        <dev id="A6E8E570-E5D5-49de-9656-FB06E40C9766" name="STAFF PC1" poe="0" model="PC" settings=" -simpc_ip 0.0.0.0  -simpc_mask 0.0.0.0  -simpc_gateway 0.0.0.0  -simpc_mac 54-89-98-04-19-B3  -simpc_mc_dstip 0.0.0.0  -simpc_mc_dstmac 00-00-00-00-00-00  -simpc_dns1 0.0.0.0  -simpc_dns2 0.0.0.0  -simpc_ipv6 ::  -simpc_prefix 128  -simpc_gatewayv6 ::  -simpc_dhcp_state 1  -simpc_dhcpv6_state 0  -simpc_dns_auto_state 1  -simpc_igmp_version 1  -simpc_group_ip_start 0.0.0.0  -simpc_src_ip_start 0.0.0.0  -simpc_group_num 0  -simpc_group_step 0  -simpc_src_num 0  -simpc_src_step 0  -simpc_type MODE_IS_INCLUDE " system_mac="54-89-98-04-19-B3" com_port="0" bootmode="0" cx="1007.000000" cy="188.000000" edit_left="1034" edit_top="242">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="BB1AFC07-B23E-4001-8007-9B849A30D3DD" name="Server1" poe="0" model="Server" settings="-domain 0 -eth 54-89-98-6F-69-7A -ipaddr 0.0.0.0 -ipmask 255.255.255.0 -gateway 0.0.0.0 -ipv6addr 2000::2 -ipv6gateway 2000::1 -prefixlen 64 -ipv4dns 0.0.0.0 -ipv6dns 3000::1 -dnslist NULL" system_mac="54-89-98-39-70-15" com_port="0" bootmode="0" cx="247.280701" cy="131.240204" edit_left="274" edit_top="185">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="Ethernet" count="1" />
+            </slot>
+        </dev>
+        <dev id="9295B61E-6555-4789-A5E9-B1FC8BA18145" name="WAC1" poe="0" model="AC6005" settings="" system_mac="00-E0-FC-50-76-CF" com_port="2000" bootmode="0" cx="38.000000" cy="193.000000" edit_left="65" edit_top="247">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="8" />
+            </slot>
+        </dev>
+        <dev id="1DEC9DE6-E178-4655-AB03-7D0D9DFB80C2" name="CORE-SW" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-17-71-69" com_port="2004" bootmode="0" cx="423.000000" cy="192.000000" edit_left="492" edit_top="182">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="650BC281-FC7E-4c47-AF66-C8DF52949912" name="AGG1-SW" poe="0" model="S5700" settings="" system_mac="4C-1F-CC-72-09-64" com_port="2008" bootmode="0" cx="792.000000" cy="192.000000" edit_left="817" edit_top="175">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="24" />
+            </slot>
+        </dev>
+        <dev id="9A7FE9ED-7CBD-4ed6-A3B7-5CF19F005D38" name="AR1" poe="0" model="AR2220" settings="" system_mac="00-E0-FC-1C-23-39" com_port="2001" bootmode="0" cx="423.000000" cy="47.000000" edit_left="447" edit_top="29">
+            <slot number="slot17" isMainBoard="1">
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+                <interface sztype="Ethernet" interfacename="GE" count="2" />
+                <interface sztype="Ethernet" interfacename="Ethernet" count="8" />
+                <interface sztype="Ethernet" interfacename="GE" count="1" />
+            </slot>
+            <slot isMainBoard="0" id="3" type="4" />
+        </dev>
+    </devices>
+    <lines>
+        <line srcDeviceID="9A7FE9ED-7CBD-4ed6-A3B7-5CF19F005D38" destDeviceID="1DEC9DE6-E178-4655-AB03-7D0D9DFB80C2">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="450.000000" srcBoundRect_Y="117.183769" srcOffset_X="-49.000000" srcOffset_Y="-18.000000" tarIndex="6" tarBoundRectIsMoved="1" tarBoundRect_X="450.000000" tarBoundRect_Y="175.816238" tarOffset_X="-50.000000" tarOffset_Y="-2.000000" />
+        </line>
+        <line srcDeviceID="1DEC9DE6-E178-4655-AB03-7D0D9DFB80C2" destDeviceID="9295B61E-6555-4789-A5E9-B1FC8BA18145">
+            <interfacePair lineName="Copper" srcIndex="2" srcBoundRectIsMoved="1" srcBoundRect_X="406.816376" srcBoundRect_Y="219.112167" srcOffset_X="-55.000000" srcOffset_Y="8.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="108.183624" tarBoundRect_Y="219.887833" tarOffset_X="-23.000000" tarOffset_Y="-13.000000" />
+        </line>
+        <line srcDeviceID="1DEC9DE6-E178-4655-AB03-7D0D9DFB80C2" destDeviceID="650BC281-FC7E-4c47-AF66-C8DF52949912">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="493.183777" srcBoundRect_Y="219.000000" srcOffset_X="-5.000000" srcOffset_Y="-15.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="775.816223" tarBoundRect_Y="219.000000" tarOffset_X="-32.000000" tarOffset_Y="-18.000000" />
+        </line>
+        <line srcDeviceID="650BC281-FC7E-4c47-AF66-C8DF52949912" destDeviceID="A6E8E570-E5D5-49de-9656-FB06E40C9766">
+            <interfacePair lineName="Copper" srcIndex="3" srcBoundRectIsMoved="1" srcBoundRect_X="862.176270" srcBoundRect_Y="218.196716" srcOffset_X="-12.000000" srcOffset_Y="8.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="990.823730" tarBoundRect_Y="215.803284" tarOffset_X="-53.000000" tarOffset_Y="8.000000" />
+        </line>
+        <line srcDeviceID="650BC281-FC7E-4c47-AF66-C8DF52949912" destDeviceID="C29D3CD8-A180-49a2-B3DE-37FC2043CA82">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="819.000000" srcBoundRect_Y="262.183777" srcOffset_X="1.000000" srcOffset_Y="-10.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="819.000000" tarBoundRect_Y="302.816223" tarOffset_X="3.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="1DEC9DE6-E178-4655-AB03-7D0D9DFB80C2" destDeviceID="924B2580-44CC-4f03-8FF5-411F757497AE">
+            <interfacePair lineName="Copper" srcIndex="1" srcBoundRectIsMoved="1" srcBoundRect_X="450.000000" srcBoundRect_Y="262.183777" srcOffset_X="3.000000" srcOffset_Y="-18.000000" tarIndex="0" tarBoundRectIsMoved="1" tarBoundRect_X="450.000000" tarBoundRect_Y="309.816223" tarOffset_X="3.000000" tarOffset_Y="0.000000" />
+        </line>
+        <line srcDeviceID="BB1AFC07-B23E-4001-8007-9B849A30D3DD" destDeviceID="1DEC9DE6-E178-4655-AB03-7D0D9DFB80C2">
+            <interfacePair lineName="Copper" srcIndex="0" srcBoundRectIsMoved="1" srcBoundRect_X="314.802551" srcBoundRect_Y="172.141785" srcOffset_X="-16.000000" srcOffset_Y="-17.000000" tarIndex="3" tarBoundRectIsMoved="1" tarBoundRect_X="409.197449" tarBoundRect_Y="204.858215" tarOffset_X="-14.000000" tarOffset_Y="-12.000000" />
+        </line>
+    </lines>
+    <shapes />
+    <txttips>
+        <txttip left="454" top="272" right="556" bottom="289" content="VLAN 10,11,12" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="456" top="140" right="543" bottom="157" content="vlan 10, 11" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="22" top="40" right="147" bottom="57" content="VLAN-IP Planning" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="175" top="226" right="232" bottom="243" content="vlan 12" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="478" top="85" right="663" bottom="117" content="GEO/O/1.10: 10.1.10.1/24&#x0D;&#x0A;GE0/0/1.11: 10.1.11.1/24" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-406364" charset="1" />
+        <txttip left="21" top="58" right="304" bottom="122" content="Staff Network:VLAN 10: 10.1.10.0 /24&#x0D;&#x0A;Guests WIFI  :VLAN 11: 10.1.11.0 /24&#x0D;&#x0A;Server       :VLAN 13: 172.16.1.0 /24&#x0D;&#x0A;WLAN         :VLAN 12: 10.1.12.0 /24" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-406364" charset="1" />
+        <txttip left="665" top="85" right="797" bottom="117" content="ROUTER-ON-A-STICK&#x0D;&#x0A;Sub-interfaces" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-32768" charset="1" />
+        <txttip left="25" top="262" right="120" bottom="279" content="DHCP for APs" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65281" charset="1" />
+        <txttip left="583" top="196" right="685" bottom="213" content="VLAN 10,11,12" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="713" top="277" right="815" bottom="294" content="VLAN 10,11,12" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="898" top="196" right="955" bottom="213" content="VLAN 10" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-7278960" charset="1" />
+        <txttip left="1138" top="239" right="1248" bottom="303" content="Router: AR2220&#x0D;&#x0A;Switch: S5700&#x0D;&#x0A;AC:     AC6005&#x0D;&#x0A;AP:     AP4050" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-8323200" charset="1" />
+        <txttip left="1137" top="219" right="1194" bottom="236" content="Devices" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="385" top="1" right="585" bottom="18" content="LAYER 2 WLAN CONFIGURATION" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="27" top="357" right="280" bottom="608" content="system-view&#x0D;&#x0A;sysname WAC1&#x0D;&#x0A;#&#x0D;&#x0A;DHCP enable&#x0D;&#x0A;vlan 12&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/1&#x0D;&#x0A; port link-type trunk&#x0D;&#x0A; port trunk allow-pass vlan 12&#x0D;&#x0A;#&#x0D;&#x0A;interface Vlanif12&#x0D;&#x0A; ip address 10.1.12.1 24&#x0D;&#x0A; dhcp select interface&#x0D;&#x0A;#&#x0D;&#x0A;capwap source interface Vlanif 12&#x0D;&#x0A;#" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-256" charset="1" />
+        <txttip left="28" top="339" right="168" bottom="356" content="WAC1 Configuration" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="479" top="67" right="581" bottom="84" content="DHCP for STAs" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65281" charset="1" />
+        <txttip left="24" top="279" right="202" bottom="311" content="Vlanif12: 10.1.12.1/24&#x0D;&#x0A;CAPWAP Source interface" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-406364" charset="1" />
+        <txttip left="29" top="631" right="411" bottom="1288" content="wlan&#x0D;&#x0A;#&#x0D;&#x0A;regulatory-domain-profile name Huawei&#x0D;&#x0A; country-code ZA&#x0D;&#x0A;#&#x0D;&#x0A;ssid-profile name STAFF&#x0D;&#x0A; ssid STAFF-WIRELESS&#x0D;&#x0A;#&#x0D;&#x0A;security-profile name STAFF&#x0D;&#x0A; security wpa-wpa2 psk pass-phrase Admin@123 aes&#x0D;&#x0A;#&#x0D;&#x0A;ssid-profile name GUEST&#x0D;&#x0A; ssid GUEST-WIRELESS&#x0D;&#x0A;#&#x0D;&#x0A;security-profile name GUEST&#x0D;&#x0A; security wpa-wpa2 psk pass-phrase Welcome@123 aes&#x0D;&#x0A;#&#x0D;&#x0A;radio-2g-profile name GUEST&#x0D;&#x0A; power auto-adjust enable&#x0D;&#x0A;#&#x0D;&#x0A;radio-2g-profile name STAFF&#x0D;&#x0A; power auto-adjust enable&#x0D;&#x0A;#&#x0D;&#x0A;vap-profile name STAFF&#x0D;&#x0A; ssid-profile STAFF&#x0D;&#x0A; security-profile STAFF&#x0D;&#x0A; service-vlan vlan-id 10&#x0D;&#x0A; forward-mode direct-forward&#x0D;&#x0A;#&#x0D;&#x0A;vap-profile name GUEST&#x0D;&#x0A; ssid-profile GUEST&#x0D;&#x0A; security-profile GUEST&#x0D;&#x0A; service-vlan vlan-id 11&#x0D;&#x0A; forward-mode direct-forward&#x0D;&#x0A;#&#x0D;&#x0A;ap-group name HuaweiOffice&#x0D;&#x0A; vap-profile STAFF wlan 1  radio all&#x0D;&#x0A; vap-profile GUEST wlan 2  radio all&#x0D;&#x0A; radio-2g-profile GUEST radio all&#x0D;&#x0A; radio-2g-profile STAFF radio all&#x0D;&#x0A;#&#x0D;&#x0A;" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-8323328" charset="1" />
+        <txttip left="30" top="613" right="230" bottom="630" content="WLAN Service Configuration" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="26" top="1315" right="453" bottom="1831" content="wlan&#x0D;&#x0A;#&#x0D;&#x0A;ap auth-mode mac-auth&#x0D;&#x0A;#&#x0D;&#x0A;ap-id 0 ap-mac 00E0-FC7F-7EF0 ap-sn 210235448310096F294E&#x0D;&#x0A;ap-group HuaweiOffice&#x0D;&#x0A;ap-name Ground-FloorAP&#x0D;&#x0A;radio 0&#x0D;&#x0A; channel 20mhz 1&#x0D;&#x0A;radio 1&#x0D;&#x0A; channel 40mhz-plus 36&#x0D;&#x0A;radio 2&#x0D;&#x0A; channel channel 80+80mhz 161&#x0D;&#x0A;#&#x0D;&#x0A;ap-id 1 ap-mac 00E0-FCA8-0AD0 ap-sn 2102354483100F808301&#x0D;&#x0A;ap-group HuaweiOffice&#x0D;&#x0A;ap-name Ground-1FloorAP&#x0D;&#x0A;radio 0&#x0D;&#x0A; channel 20mhz 1&#x0D;&#x0A; frequency 2g&#x0D;&#x0A; eirp 60&#x0D;&#x0A; coverage distance 40&#x0D;&#x0A;radio 1&#x0D;&#x0A; channel 40mhz-plus 36&#x0D;&#x0A; frequency 5g&#x0D;&#x0A; eirp 127&#x0D;&#x0A; coverage distance 40&#x0D;&#x0A;radio 2&#x0D;&#x0A; channel channel 80+80mhz 161&#x0D;&#x0A; frequency 5g&#x0D;&#x0A; eirp 127&#x0D;&#x0A; coverage distance 40&#x0D;&#x0A;#" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-8323328" charset="1" />
+        <txttip left="27" top="1297" right="242" bottom="1314" content="Adopt wireless Access Points" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="474" top="337" right="659" bottom="369" content="MAC 00E0-FC7F-7EF0&#x0D;&#x0A;S/N 210235448310096F294E" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-1" charset="1" />
+        <txttip left="846" top="330" right="1031" bottom="362" content="MAC 00E0-FCA8-0AD0&#x0D;&#x0A;S/N 2102354483100F808301" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-1" charset="1" />
+        <txttip left="439" top="498" right="715" bottom="921" content="system-view&#x0D;&#x0A;sysname CORE-SW&#x0D;&#x0A;#&#x0D;&#x0A;vlan batch 10 11 12&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/2&#x0D;&#x0A; description connect-AP&#x0D;&#x0A; port link-type hybrid&#x0D;&#x0A; port hybrid tagged vlan 10 11&#x0D;&#x0A; port hybrid untagged vlan 12&#x0D;&#x0A; port hybrid pvid vlan 12&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/7&#x0D;&#x0A; description connect-Router&#x0D;&#x0A; port link-type trunk&#x0D;&#x0A; port trunk allow-pass vlan 10 11&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/3&#x0D;&#x0A; description connect-AC&#x0D;&#x0A; port link-type trunk&#x0D;&#x0A; port trunk allow-pass vlan 12&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/1&#x0D;&#x0A; description connect-AGG-SW&#x0D;&#x0A; port link-type trunk&#x0D;&#x0A; port trunk allow-pass vlan 10 11 12&#x0D;&#x0A;#" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-256" charset="1" />
+        <txttip left="440" top="480" right="603" bottom="497" content="CORE-SW Configuration" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="720" top="503" right="996" bottom="848" content="system-view&#x0D;&#x0A;sysname AGG1-SW&#x0D;&#x0A;#&#x0D;&#x0A;vlan batch 10 11 12&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/1&#x0D;&#x0A; description connect-CORE-SW&#x0D;&#x0A; port link-type trunk&#x0D;&#x0A; port trunk allow-pass vlan 10 11 12&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/2&#x0D;&#x0A; description connect-AP&#x0D;&#x0A; port link-type hybrid&#x0D;&#x0A; port hybrid tagged vlan 10 11&#x0D;&#x0A; port hybrid untagged vlan 12&#x0D;&#x0A; port hybrid pvid vlan 12&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/4&#x0D;&#x0A; description connect-STAFFPC1&#x0D;&#x0A; port link-type access&#x0D;&#x0A; port default vlan 10&#x0D;&#x0A;#" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-256" charset="1" />
+        <txttip left="721" top="485" right="884" bottom="502" content="AGG1-SW Configuration" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="1003" top="504" right="1286" bottom="817" content="system-view&#x0D;&#x0A;sysname AR1&#x0D;&#x0A;dhcp enable&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/1.10&#x0D;&#x0A; description subinterface-STAFF&#x0D;&#x0A; dot1q termination vid 10&#x0D;&#x0A; ip address 10.1.10.1 24&#x0D;&#x0A; arp broadcast enable&#x0D;&#x0A; dhcp select interface&#x0D;&#x0A; dhcp server dns-list 8.8.8.8 1.1.1.1&#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/1.11&#x0D;&#x0A; description subinterface-GUESTS&#x0D;&#x0A; dot1q termination vid 11&#x0D;&#x0A; ip address 10.1.11.1 24&#x0D;&#x0A; arp broadcast enable&#x0D;&#x0A; dhcp select interface&#x0D;&#x0A; dhcp server dns-list 8.8.8.8 1.1.1.1&#x0D;&#x0A;#" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-256" charset="1" />
+        <txttip left="1004" top="486" right="1136" bottom="503" content="AR1 Configuration" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="1006" top="846" right="1569" bottom="972" content="#&#x0D;&#x0A;acl number 3000  &#x0D;&#x0A; rule 5 deny ip source 10.1.11.0 0.0.0.255 destination 10.1.10.0 0.0.0.255 &#x0D;&#x0A; rule 10 permit ip &#x0D;&#x0A;#&#x0D;&#x0A;interface GigabitEthernet0/0/1.11&#x0D;&#x0A; traffic-filter inbound acl 3000&#x0D;&#x0A;#" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-8323328" charset="1" />
+        <txttip left="1007" top="828" right="1389" bottom="845" content="To prevent Guests from accessing the Staff Network" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+        <txttip left="1136" top="330" right="1367" bottom="456" content="display ap all&#x0D;&#x0A;display ap unauthorized record&#x0D;&#x0A;display station all&#x0D;&#x0A;display vlan pool all&#x0D;&#x0A;display vlan pool name staff&#x0D;&#x0A;&#x0D;&#x0A;[wlan-view]ap-reset all&#x0D;&#x0A;[wlan-view]ap-confirm all" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-16777216" txtbkcolor="-8323200" charset="1" />
+        <txttip left="1137" top="312" right="1254" bottom="329" content="Useful Commands" fontname="Consolas" fontstyle="0" editsize="100" txtcolor="-1" txtbkcolor="-65536" charset="1" />
+    </txttips>
+</topo>
